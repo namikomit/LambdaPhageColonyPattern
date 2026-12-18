@@ -1,5 +1,10 @@
 # LambdaPhageColonyPattern
-G. Stephenson, A. S. Nadig, T. Parmar, K. V. Kumar, N. Mitarai, S. Krishna and S. Thutupalli: Interplay of mechanics, growth and viral infection dynamics in a spatially expanding bacterial colony
+G. Stephenson, A. S. Nadig, T. Parmar, K. V. Kumar, N. Mitarai, S. Krishna and S. Thutupalli: Interplay of mechanics, growth and viral infection dynamics in a spatially expanding bacterial colony.
+
+BioRxiv (2025) https://doi.org/10.64898/2026.10.02.755697
+
+
+
 The program simulates a colony of E. coli growing on a 2D square lattice while temperate phage infect it. It produces the model results in Figure 5 and Figures S6–S7 of the paper. Section 5 of the paper describes the model in full.
 
 Requirements:
